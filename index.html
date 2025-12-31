@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Register_block">
+        <h2>Welcome, Register</h2>
+        <input type="text" id="first_name_input" placeholder="Enter Your First Name">
+        <hr>
+        <input type="text" id="last_name_input" placeholder="Enter Your Last Name">
+        <hr>
+        <input type="text" id="user_name_input" placeholder="Enter Your Username">
+        <hr>
+        <input type="number" id="mobile_number_input" placeholder="Enter Your Number">
+        <hr>
+        <input type="password" id="password" placeholder="Enter Your password">
+        <hr>
+        <button id="Rbtn" onclick="Rbtn()" >LOGIN</button>
+        <p id="Rpara"></p>
+    </div>
+    <div class="Login_block">
+        <h2 class="Lheading">Alredy Have Account ?</h2>
+        <p class="Lpara">Login and discover great places</p>
+        <button id="Lbtn" onclick="Lbtn()" >SIGN IN</button>
+    </div>
+    <script>
+        function Rbtn(){
+            const userNAME = document.getElementById("user_name_input").value ;
+            const number = document.getElementById("mobile_number_input").value ; 
+            const password = document.getElementById("password").value ;
+            if (userNAME.length <= 10){
+                document.getElementById("Rpara").innerHTML = "Username Should Be More Than 10 Digit";
+            }
+            else if (password.length <= 6){
+                document.getElementById("Rpara").innerHTML = "Password Should Be More Than 6 Digit";
+            }
+            else if (number.length < 10){
+                document.getElementById("Rpara").innerHTML = "Enter Valid Number";
+            }
+            else if (number.length > 10){
+                Document.getElementById("Rpara").innerHTML = "Enter Valid Number";
+            }
+            else{
+                document.getElementById("Rpara").innerHTML = "Access"
+                window.open("https://harshity1809-ai.github.io/Capstone-Project-/")
+            }
+        }
+        function Lbtn(){
+            window.open("http://127.0.0.1:5500/login.html")
+        }
+    </script>
+</body>
+</html>

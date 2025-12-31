@@ -1,0 +1,97 @@
+body{
+    display:flex;
+    justify-content: center;
+    position: relative;
+    top: 110px;
+    font-size: larger;
+    background-image: linear-gradient(rgb(8, 106, 145));
+}
+.Register_block{
+    height: 450px;
+    width: fit-content;
+    background-color: white;
+    border: 2px solid white;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(1);
+    column-gap: 50px;   
+    gap: 10px;
+    justify-content: center;
+    padding: 50px;
+}
+#first_name_input{
+    height: 25px;
+    width: 400px;
+    border: none;
+    text-align: center;
+}
+#last_name_input{
+    height: 25px;
+    width: 400px;
+    border: none;
+    text-align: center;
+}
+#user_name_input{
+    height: 25px;
+    width: 400px;
+    border: none;
+    text-align: center;
+}
+#email_input{
+    height: 25px;
+    width: 400px;
+    border: none;
+    text-align: center;
+}
+#mobile_number_input{
+    height: 25px;
+    width: 400px;
+    border: none;
+    text-align: center;
+}
+#password{
+    height: 25px;
+    width: 400px;
+    border: none;
+    text-align: center;
+}
+#Rbtn{
+    height: 30px;
+    border-radius: 50px;
+    text-align: center;
+    background-color: rgb(241, 88, 88);
+    border: 2px solid rgb(241, 88, 88);
+    color: white;
+}
+#Rbtn:hover{
+    border: 2 px solid rgb(241, 88, 88);
+    color: rgb(241, 88, 88);
+    background: transparent;
+}
+hr{
+    width: 400px;
+}
+.Login_block{
+    height: 554px;
+    width: 300px;
+    text-align: center;
+    background-image: url(./53331482_2283781921869816_2361277172979920993_n.webp);
+    color: white;
+}
+#Lbtn{
+    height: 30px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 30px;
+    background: transparent;
+    position: relative;
+    top: 300px;
+}
+#Lbtn:hover{
+    opacity: 0.6;
+}
+#Rpara{
+    position: relative;
+    bottom: 12px;
+    color: red;
+}
